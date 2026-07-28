@@ -35,9 +35,11 @@ export function DefinitionBlock() {
       </div>
 
       <div className="pl-[3.25rem] text-neutral-400 max-w-sm leading-relaxed text-sm">
-        <span className="text-neutral-500 italic">n.</span> An avant-garde
-        digital experience merging professional engineering craft with unbridled
-        kreative vision. Not a resume — an immersive narrative.
+        <span className="text-neutral-500 italic">n.</span>{" "}
+        <span className="font-bold text-kort-blue">{"Kwazi Ngidi's"}</span>{" "}
+        portfolio wich is a digital experience merging professional engineering
+        craft with unbridled kreative vision. Not a resume, but an immersive
+        narrative.
       </div>
     </div>
   );

@@ -382,7 +382,6 @@ export function MacGuffinScene({
       }}
       style={{ background: "transparent", position: "absolute", inset: 0 }}
     >
-      <spotLight position={[-3, 4, 6]} intensity={10} />
       <Scene scrollProgress={scrollProgress} hoveredBracket={hoveredBracket} />
     </Canvas>
   );
